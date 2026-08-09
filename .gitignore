@@ -1,0 +1,26 @@
+# Внутренние документы: прайс, скидки, красные флаги клиентов, план запуска.
+# Не для публичного репозитория — файлы остаются на диске и синхронизируются
+# через OneDrive, но в git и на GitHub не попадают.
+_private/
+
+.env
+*.env
+!.env.example
+credentials.json
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+*.db
+*.sqlite3
+data/knowledge/*
+!data/knowledge/.gitkeep
+data/uploads/
+
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
